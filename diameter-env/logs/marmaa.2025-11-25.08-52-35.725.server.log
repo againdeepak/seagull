@@ -1,0 +1,502 @@
+2025-11-25.08:52:35.726|A|START log
+2025-11-25.08:52:35.727|A|Platform use LITTLE_ENDIAN coding
+2025-11-25.08:52:35.727|A|Integer32 Type size is: 8
+2025-11-25.08:52:35.727|A|Integer64 Type size is: 8
+2025-11-25.08:52:35.727|A|Configuration data:
+                       | |option_log_file  [../logs/marmaa.server.log]
+                       | |option_conf_file [../config/conf.server.xml]
+                       | |option_dico_file [../config/base_cx.xml]
+                       | |option_scen_file [../scenario/marmaa.server.xml]
+                       | |log_stat_file    [../logs/server-stat.csv]
+                       | |option_log_level [ET]
+                       | |option_bg_mode   [false]
+                       | |call_rate        [0]
+                       | |burst_limit      [0]
+                       | |max_send         [2000]
+                       | |max_receive      [2000]
+                       | |select_timeout   [50]
+                       | |max_simult_calls [2000]
+                       | |call_timeout_ms  [10000]
+                       | |msg_buffer_size  [4096]
+                       | |display_period   [1]
+                       | |log_stat_period  [1]
+                       | |resp_time_repart [50,75,100,150,300,5000]
+                       | |number_calls     [0]
+                       | |notimelog        [false]
+                       | |msg check        [false]
+                       | |msg check mask   [P]
+                       | |check behaviour  [warning]
+                       | |call rate scale  [1]
+                       | |model traffic    [best-effort]
+                       | |external data file    [none]
+                       | |external data select  [sequential]
+2025-11-25.08:52:35.728|A|PID [3270493]
+2025-11-25.08:54:53.230|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.08:54:53.230|T|Unexpected (no scenario found) call with session-id [3587211633]
+2025-11-25.08:54:53.230|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3587211633]
+                       |M|[EtE-id] = [ 3587211633]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.08:54:58.243|T|channel [channel-1] closed
+2025-11-25.08:55:08.477|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.08:55:08.477|T|Unexpected (no scenario found) call with session-id [3603684000]
+2025-11-25.08:55:08.477|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3603684000]
+                       |M|[EtE-id] = [ 3603684000]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.08:55:13.492|T|channel [channel-1] closed
+2025-11-25.09:02:50.667|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.09:02:50.667|T|Unexpected (no scenario found) call with session-id [3458830163]
+2025-11-25.09:02:50.667|T|Unexpected message received [ [DWR
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 64]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 280]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830163]
+                       |M|[EtE-id] = [ 3458830163]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.09:22:50.083|T|channel [channel-1] closed
+2025-11-25.09:32:51.962|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.09:32:51.962|T|Unexpected (no scenario found) call with session-id [3458830164]
+2025-11-25.09:32:51.962|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830164]
+                       |M|[EtE-id] = [ 3458830164]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.09:33:01.962|T|channel [channel-1] closed
+2025-11-25.09:43:01.824|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.09:43:01.824|T|Unexpected (no scenario found) call with session-id [3458830165]
+2025-11-25.09:43:01.824|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830165]
+                       |M|[EtE-id] = [ 3458830165]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.09:43:11.824|T|channel [channel-1] closed
+2025-11-25.09:53:10.072|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.09:53:10.072|T|Unexpected (no scenario found) call with session-id [3458830166]
+2025-11-25.09:53:10.072|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830166]
+                       |M|[EtE-id] = [ 3458830166]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.09:53:20.073|T|channel [channel-1] closed
+2025-11-25.10:03:21.210|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.10:03:21.210|T|Unexpected (no scenario found) call with session-id [3458830167]
+2025-11-25.10:03:21.210|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830167]
+                       |M|[EtE-id] = [ 3458830167]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.10:03:31.210|T|channel [channel-1] closed
+2025-11-25.10:13:29.215|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.10:13:29.215|T|Unexpected (no scenario found) call with session-id [3458830168]
+2025-11-25.10:13:29.215|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830168]
+                       |M|[EtE-id] = [ 3458830168]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.10:13:39.216|T|channel [channel-1] closed
+2025-11-25.10:23:38.038|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.10:23:38.038|T|Unexpected (no scenario found) call with session-id [3458830169]
+2025-11-25.10:23:38.038|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830169]
+                       |M|[EtE-id] = [ 3458830169]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.10:23:48.038|T|channel [channel-1] closed
+2025-11-25.10:25:14.887|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.10:25:14.887|T|Unexpected (no scenario found) call with session-id [0]
+2025-11-25.10:25:14.887|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 240]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 0]
+                       |M|[EtE-id] = [ 0]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 73 65 61 67 75 6c 6c 2e 69 6d 73 2e 68 70 69 6e 
+                       |M| 74 65 6c 63 6f 2e 6f 72 67 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 0a 03 fc 5e 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 48 50 20 43 78 20 49 6e 74 65 72 66 61 63 65 
+                       |M| ]
+                       |M| [Origin-State-Id
+                       |M| (avp-code = 278)(flags = 64)] = [1094807040]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Auth-Application-Id
+                       |M| (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| [Acct-Application-Id
+                       |M| (avp-code = 259)(flags = 64)] = [0]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| | [Acct-Application-Id
+                       |M| | (avp-code = 259)(flags = 64)] = [0]
+                       |M| ]
+                       |M| [Firmware-Revision
+                       |M| (avp-code = 267)(flags = 0)] = [1]
+                       |M|]
+                       | |]
+2025-11-25.10:25:25.074|T|channel [channel-1] closed
+2025-11-25.10:33:46.155|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.10:33:46.155|T|Unexpected (no scenario found) call with session-id [3458830170]
+2025-11-25.10:33:46.155|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 180]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3458830170]
+                       |M|[EtE-id] = [ 3458830170]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.10:33:56.155|T|channel [channel-1] closed

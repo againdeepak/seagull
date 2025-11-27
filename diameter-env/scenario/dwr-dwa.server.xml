@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<scenario name="dwr-dwa-server">
+
+  <!-- Receive DWR -->
+  <receive channel="channel-1">
+    <message name="DWR">
+      <avp name="Origin-Host" value="seagull.ims.hpintelco.org"/>
+      <avp name="Origin-Realm" value="ims.hpintelco.org"/>
+    </message>
+    <action>
+      <log string="Server: Received DWR"/>
+    </action>
+  </receive>
+
+  <!-- Send DWA -->
+  <send channel="channel-1">
+    <message name="DWA">
+      <avp name="Result-Code" value="2001"/>
+      <avp name="Origin-Host" value="idefix.grenoble.hp.com"/>
+      <avp name="Origin-Realm" value="grenoble.hp.com"/>
+    </message>
+    <action>
+      <log string="Server: Sent DWA"/>
+    </action>
+  </send>
+
+</scenario>
+

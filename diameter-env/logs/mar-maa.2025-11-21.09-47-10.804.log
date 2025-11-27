@@ -1,0 +1,5 @@
+2025-11-21.09:47:10.805|A|START log
+2025-11-21.09:47:10.806|E|Chanel [trans-1] unknowm for the send command
+2025-11-21.09:47:10.806|E|Bad scenario definition
+2025-11-21.09:47:10.806|E|Init scenario error
+2025-11-21.09:47:10.806|A|STOP  log

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<seagullConf>
+  <!-- General settings -->
+  <log>
+    <file value="../logs/dwr-dwa.server.log"/>
+    <level value="ET"/> <!-- Error+Trace -->
+  </log>
+
+  <!-- Diameter stack config -->
+  <diameter>
+    <originHost value="idefix.grenoble.hp.com"/>
+    <originRealm value="grenoble.hp.com"/>
+    <vendorId value="11"/>
+    <productName value="HP Cx Interface"/>
+    <firmwareRevision value="1"/>
+  </diameter>
+
+  <!-- Channel definition: server mode, TCP, port 3868 -->
+  <channel name="channel-1" mode="server">
+    <trans type="ip" protocol="tcp">
+      <localPort value="3868"/>
+    </trans>
+  </channel>
+</seagullConf>
+

@@ -1,0 +1,54 @@
+2025-11-21.11:10:35.573|A|START log
+2025-11-21.11:10:35.573|A|Platform use LITTLE_ENDIAN coding
+2025-11-21.11:10:35.573|A|Integer32 Type size is: 8
+2025-11-21.11:10:35.573|A|Integer64 Type size is: 8
+2025-11-21.11:10:35.573|A|Configuration data:
+                       | |option_log_file  [../logs/marmaa.server.log]
+                       | |option_conf_file [../config/conf.server.xml]
+                       | |option_dico_file [../config/base_cx.xml]
+                       | |option_scen_file [../scenario/marmaa.server.xml]
+                       | |log_stat_file    [../logs/server-stat.csv]
+                       | |option_log_level [ET]
+                       | |option_bg_mode   [false]
+                       | |call_rate        [0]
+                       | |burst_limit      [0]
+                       | |max_send         [2000]
+                       | |max_receive      [2000]
+                       | |select_timeout   [50]
+                       | |max_simult_calls [2000]
+                       | |call_timeout_ms  [10000]
+                       | |msg_buffer_size  [4096]
+                       | |display_period   [1]
+                       | |log_stat_period  [1]
+                       | |resp_time_repart [50,75,100,150,300,5000]
+                       | |number_calls     [0]
+                       | |notimelog        [false]
+                       | |msg check        [false]
+                       | |msg check mask   [P]
+                       | |check behaviour  [warning]
+                       | |call rate scale  [1]
+                       | |model traffic    [best-effort]
+                       | |external data file    [none]
+                       | |external data select  [sequential]
+2025-11-21.11:10:35.574|A|PID [865929]
+2025-11-21.11:22:23.944|E|Unexpexted message that doesn't match the scenario.
+2025-11-21.11:22:23.944|T|Unexpected (no scenario found) call with session-id [1948400520]
+2025-11-21.11:22:23.944|T|Unexpected message received [ [DWR
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 64]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 280]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 1948400520]
+                       |M|[EtE-id] = [ 1948400520]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 65 70 64 67 2e 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 6c 6f 63 61 6c 64 6f 6d 61 69 6e 
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-21.11:26:02.368|A|STOP  log

@@ -1,0 +1,81 @@
+2025-11-25.06:29:33.969|A|START log
+2025-11-25.06:29:33.969|A|Platform use LITTLE_ENDIAN coding
+2025-11-25.06:29:33.969|A|Integer32 Type size is: 8
+2025-11-25.06:29:33.969|A|Integer64 Type size is: 8
+2025-11-25.06:29:33.969|A|Configuration data:
+                       | |option_log_file  [../logs/marmaa.server.log]
+                       | |option_conf_file [../config/conf.server.xml]
+                       | |option_dico_file [../config/base_cx.xml]
+                       | |option_scen_file [../scenario/marmaa.server.xml]
+                       | |log_stat_file    [../logs/server-stat.csv]
+                       | |option_log_level [ET]
+                       | |option_bg_mode   [false]
+                       | |call_rate        [0]
+                       | |burst_limit      [0]
+                       | |max_send         [2000]
+                       | |max_receive      [2000]
+                       | |select_timeout   [50]
+                       | |max_simult_calls [2000]
+                       | |call_timeout_ms  [10000]
+                       | |msg_buffer_size  [4096]
+                       | |display_period   [1]
+                       | |log_stat_period  [1]
+                       | |resp_time_repart [50,75,100,150,300,5000]
+                       | |number_calls     [0]
+                       | |notimelog        [false]
+                       | |msg check        [false]
+                       | |msg check mask   [P]
+                       | |check behaviour  [warning]
+                       | |call rate scale  [1]
+                       | |model traffic    [best-effort]
+                       | |external data file    [none]
+                       | |external data select  [sequential]
+2025-11-25.06:29:33.971|A|PID [3203706]
+2025-11-25.06:31:43.771|E|Unexpexted message that doesn't match the scenario.
+2025-11-25.06:31:43.771|T|Unexpected (no scenario found) call with session-id [3169868913]
+2025-11-25.06:31:43.771|T|Unexpected message received [ [CER
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 200]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 257]
+                       |M|[application-id] = [ 0]
+                       |M|[HbH-id] = [ 3169868913]
+                       |M|[EtE-id] = [ 3169868913]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 73 65 61 67 75 6c 6c 2e 69 6d 73 2e 68 70 69 6e 
+                       |M| 74 65 6c 63 6f 2e 6f 72 67 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [Host-IP-Address
+                       |M| (avp-code = 257)(flags = 64)] = [
+                       |M| 00 01 7f 00 00 01 
+                       |M| ]
+                       |M| [Vendor-Id
+                       |M| (avp-code = 266)(flags = 64)] = [11]
+                       |M| [Product-Name
+                       |M| (avp-code = 269)(flags = 64)] = [
+                       |M| 6f 73 6d 6f 2d 65 70 64 67 
+                       |M| ]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [10415]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [13019]
+                       |M| [Supported-Vendor-Id
+                       |M| (avp-code = 265)(flags = 64)] = [5535]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-25.06:31:48.784|T|channel [channel-1] closed
+2025-11-25.06:35:14.704|T|channel [channel-1] closed
+2025-11-25.06:57:52.619|A|STOP  log

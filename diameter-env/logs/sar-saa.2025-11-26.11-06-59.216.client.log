@@ -1,0 +1,35 @@
+2025-11-26.11:06:59.218|A|START log
+2025-11-26.11:06:59.219|A|Platform use LITTLE_ENDIAN coding
+2025-11-26.11:06:59.219|A|Integer32 Type size is: 8
+2025-11-26.11:06:59.219|A|Integer64 Type size is: 8
+2025-11-26.11:06:59.219|A|Configuration data:
+                       | |option_log_file  [../logs/sar-saa.client.log]
+                       | |option_conf_file [../config/conf.client.xml]
+                       | |option_dico_file [../config/base_cx.xml]
+                       | |option_scen_file [../scenario/sar-saa.client.xml]
+                       | |log_stat_file    [none]
+                       | |option_log_level [ET]
+                       | |option_bg_mode   [false]
+                       | |call_rate        [1]
+                       | |burst_limit      [0]
+                       | |max_send         [2]
+                       | |max_receive      [2]
+                       | |select_timeout   [50]
+                       | |max_simult_calls [2000]
+                       | |call_timeout_ms  [10000]
+                       | |msg_buffer_size  [4096]
+                       | |display_period   [1]
+                       | |log_stat_period  [1]
+                       | |resp_time_repart [50,75,100,150,300,5000]
+                       | |number_calls     [2]
+                       | |notimelog        [false]
+                       | |msg check        [false]
+                       | |msg check mask   [P]
+                       | |check behaviour  [warning]
+                       | |call rate scale  [1]
+                       | |model traffic    [best-effort]
+                       | |external data file    [none]
+                       | |external data select  [sequential]
+2025-11-26.11:06:59.220|E|No file defined for statistic log
+2025-11-26.11:06:59.220|A|PID [412473]
+2025-11-26.11:07:01.222|A|STOP  log

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<scenario>
+
+<!-- ======================================================= -->
+<!--                     CER → CEA                           -->
+<!-- ======================================================= -->
+<init>
+
+  <receive channel="channel-1">
+      <command name="CER"></command>
+      <action>
+          <store name="HbH" entity="HbH-id"></store>
+          <store name="E2E" entity="EtE-id"></store>
+      </action>
+  </receive>
+
+  <send channel="channel-1">
+      <action>
+          <restore name="HbH" entity="HbH-id"></restore>
+          <restore name="E2E" entity="EtE-id"></restore>
+      </action>
+
+      <command name="CEA">
+          <avp name="Result-Code" value="2001"></avp>
+          <avp name="Origin-Host" value="idefix.grenoble.hp.com"></avp>
+          <avp name="Origin-Realm" value="grenoble.hp.com"></avp>
+          <avp name="Vendor-Id" value="11"></avp>
+          <avp name="Auth-Application-Id" value="16777265"></avp>
+      </command>
+  </send>
+
+</init>
+
+
+
+<!-- ======================================================= -->
+<!--      DWR → DWA AND SAR → SAA inside SAME TRAFFIC BLOCK  -->
+<!-- ======================================================= -->
+<traffic loop="true">
+
+    <!-- ========= RECEIVE DWR (asynchronous) ========== -->
+    <receive channel="channel-1">
+        <command name="DWR"></command>
+        <action>
+            <store name="HbH" entity="HbH-id"></store>
+            <store name="E2E" entity="EtE-id"></store>
+        </action>
+    </receive>
+
+    <!-- ========= SEND DWA ========== -->
+    <send channel="channel-1">
+        <action>
+            <restore name="HbH" entity="HbH-id"></restore>
+            <restore name="E2E" entity="EtE-id"></restore>
+        </action>
+        <command name="DWA">
+            <avp name="Result-Code" value="2001"></avp>
+            <avp name="Origin-Host" value="idefix.grenoble.hp.com"></avp>
+            <avp name="Origin-Realm" value="grenoble.hp.com"></avp>
+        </command>
+    </send>
+
+
+
+    <!-- ========= RECEIVE SAR ========== -->
+    <receive channel="channel-1">
+        <command name="SAR"></command>
+        <action>
+            <store name="HbH" entity="HbH-id"></store>
+            <store name="E2E" entity="EtE-id"></store>
+            <store name="Session-Id" entity="Session-Id"></store>
+            <store name="User-Name" entity="User-Name"></store>
+        </action>
+    </receive>
+
+    <!-- ========= SEND SAA ========== -->
+    <send channel="channel-1">
+        <action>
+            <restore name="HbH" entity="HbH-id"></restore>
+            <restore name="E2E" entity="EtE-id"></restore>
+            <restore name="Session-Id" entity="Session-Id"></restore>
+            <restore name="User-Name" entity="User-Name"></restore>
+        </action>
+
+        <command name="SAA">
+            <avp name="Session-Id" value="$(Session-Id)"></avp>
+            <avp name="Result-Code" value="2001"></avp>
+            <avp name="Auth-Session-State" value="1"></avp>
+            <avp name="Origin-Host" value="idefix.grenoble.hp.com"></avp>
+            <avp name="Origin-Realm" value="grenoble.hp.com"></avp>
+            <avp name="User-Name" value="$(User-Name)"></avp>
+        </command>
+
+    </send>
+
+</traffic>
+
+</scenario>
+

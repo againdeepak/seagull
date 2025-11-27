@@ -1,0 +1,154 @@
+2025-11-26.11:12:15.845|A|START log
+2025-11-26.11:12:15.846|A|Platform use LITTLE_ENDIAN coding
+2025-11-26.11:12:15.846|A|Integer32 Type size is: 8
+2025-11-26.11:12:15.846|A|Integer64 Type size is: 8
+2025-11-26.11:12:15.846|A|Configuration data:
+                       | |option_log_file  [../logs/marmaa.server.log]
+                       | |option_conf_file [../config/conf.server.xml]
+                       | |option_dico_file [../config/base_cx.xml]
+                       | |option_scen_file [../scenario/marmaa.server.xml]
+                       | |log_stat_file    [../logs/server-stat.csv]
+                       | |option_log_level [ET]
+                       | |option_bg_mode   [false]
+                       | |call_rate        [0]
+                       | |burst_limit      [0]
+                       | |max_send         [2000]
+                       | |max_receive      [2000]
+                       | |select_timeout   [50]
+                       | |max_simult_calls [2000]
+                       | |call_timeout_ms  [10000]
+                       | |msg_buffer_size  [4096]
+                       | |display_period   [1]
+                       | |log_stat_period  [1]
+                       | |resp_time_repart [50,75,100,150,300,5000]
+                       | |number_calls     [0]
+                       | |notimelog        [false]
+                       | |msg check        [false]
+                       | |msg check mask   [P]
+                       | |check behaviour  [warning]
+                       | |call rate scale  [1]
+                       | |model traffic    [best-effort]
+                       | |external data file    [none]
+                       | |external data select  [sequential]
+2025-11-26.11:12:15.847|A|PID [414736]
+2025-11-26.11:12:17.850|E|Unexpexted message that doesn't match the scenario.
+2025-11-26.11:12:17.850|T|Unexpected message on call with session-id [ 73 65 73 73 69 6f 6e 2d 69 64 2d 31 ]
+2025-11-26.11:12:17.850|T|Received [MAR] when expecting [SAR]
+2025-11-26.11:12:17.850|T|Unexpected message received [ [MAR
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 236]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 303]
+                       |M|[application-id] = [ 16777265]
+                       |M|[HbH-id] = [ 0]
+                       |M|[EtE-id] = [ 0]
+                       |M| [Session-Id
+                       |M| (avp-code = 263)(flags = 64)] = [
+                       |M| 73 65 73 73 69 6f 6e 2d 69 64 2d 31 
+                       |M| ]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| ]
+                       |M| [Auth-Session-State
+                       |M| (avp-code = 277)(flags = 64)] = [1]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 73 65 61 67 75 6c 6c 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [Destination-Realm
+                       |M| (avp-code = 283)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [User-Name
+                       |M| (avp-code = 1)(flags = 64)] = [
+                       |M| 64 65 65 70 61 6b 6b 75 6d 61 72 40 64 75 6d 6d 
+                       |M| 79 2e 63 6f 6d 
+                       |M| ]
+                       |M| [SIP-Auth-Data-Item
+                       |M| (avp-code = 612)(flags = 192)(Vendor-ID = 10415)] = [
+                       |M| | [SIP-Authentication-Scheme
+                       |M| | (avp-code = 608)(flags = 192)(Vendor-ID = 10415)] = [
+                       |M| | 45 41 50 2d 41 4b 41 
+                       |M| | ]
+                       |M| ]
+                       |M| [SIP-Number-Auth-Items
+                       |M| (avp-code = 607)(flags = 192)(Vendor-ID = 10415)] = [1]
+                       |M|]
+                       | |]
+2025-11-26.11:12:17.850|T|Execution error on call with session-id [ 73 65 73 73 69 6f 6e 2d 69 64 2d 31 ]
+2025-11-26.11:12:17.850|E|Unexpexted message that doesn't match the scenario.
+2025-11-26.11:12:17.850|T|Unexpected (no scenario found) call with session-id [ 73 65 73 73 69 6f 6e 2d 69 64 2d 31 ]
+2025-11-26.11:12:17.850|T|Unexpected message received [ [SAR
+                       |M|[protocol-version] = [ 1]
+                       |M|[msg-length] = [ 324]
+                       |M|[flags] = [ 128]
+                       |M|[cmd-code] = [ 301]
+                       |M|[application-id] = [ 16777265]
+                       |M|[HbH-id] = [ 0]
+                       |M|[EtE-id] = [ 0]
+                       |M| [Session-Id
+                       |M| (avp-code = 263)(flags = 64)] = [
+                       |M| 73 65 73 73 69 6f 6e 2d 69 64 2d 31 
+                       |M| ]
+                       |M| [Vendor-Specific-Application-Id
+                       |M| (avp-code = 260)(flags = 64)] = [
+                       |M| | [Vendor-Id
+                       |M| | (avp-code = 266)(flags = 64)] = [10415]
+                       |M| | [Auth-Application-Id
+                       |M| | (avp-code = 258)(flags = 64)] = [16777265]
+                       |M| | [Acct-Application-Id
+                       |M| | (avp-code = 259)(flags = 64)] = [0]
+                       |M| ]
+                       |M| [Auth-Session-State
+                       |M| (avp-code = 277)(flags = 64)] = [1]
+                       |M| [Origin-Host
+                       |M| (avp-code = 264)(flags = 64)] = [
+                       |M| 73 65 61 67 75 6c 6c 
+                       |M| ]
+                       |M| [Origin-Realm
+                       |M| (avp-code = 296)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [Destination-Realm
+                       |M| (avp-code = 283)(flags = 64)] = [
+                       |M| 69 6d 73 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 
+                       |M| 67 
+                       |M| ]
+                       |M| [User-Name
+                       |M| (avp-code = 1)(flags = 64)] = [
+                       |M| 64 75 6d 6d 79 75 73 65 72 40 64 75 6d 6d 79 2e 
+                       |M| 63 6f 6d 
+                       |M| ]
+                       |M| [Server-Name
+                       |M| (avp-code = 3)(flags = 192)(Vendor-ID = 10415)] = [
+                       |M| 73 65 61 67 75 6c 6c 
+                       |M| ]
+                       |M| [Server-Assignment-Type
+                       |M| (avp-code = 15)(flags = 192)(Vendor-ID = 10415)] = [1]
+                       |M| [User-Data-Request-Type
+                       |M| (avp-code = 25)(flags = 192)(Vendor-ID = 10415)] = [0]
+                       |M| [Public-Identity
+                       |M| (avp-code = 2)(flags = 192)(Vendor-ID = 10415)] = [
+                       |M| 73 69 70 3a 6f 6c 69 76 69 65 72 6a 40 69 6d 73 
+                       |M| 2e 68 70 69 6e 74 65 6c 63 6f 2e 6f 72 67 
+                       |M| ]
+                       |M| [Destination-Host
+                       |M| (avp-code = 293)(flags = 64)] = [
+                       |M| 68 73 73 2e 69 6d 73 2e 68 70 69 6e 74 65 6c 63 
+                       |M| 6f 2e 6f 72 67 
+                       |M| ]
+                       |M|]
+                       | |]
+2025-11-26.11:12:27.915|T|channel [channel-1] closed
+2025-11-26.11:13:32.427|A|STOP  log

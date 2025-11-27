@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<scenario>
+
+<!-- Counters -->
+<counter>
+  <counterdef name="HbH-counter" init="1000"></counterdef>
+  <counterdef name="EtE-counter" init="2000"></counterdef>
+  <counterdef name="session-counter" init="0"></counterdef>
+</counter>
+
+<!-- ===========================
+     INIT: CER / CEA handshake
+     =========================== -->
+<init>
+  <send channel="channel-1">
+    <command name="CER">
+      <avp name="Origin-Host" value="osmo-epdg.local"></avp>
+      <avp name="Origin-Realm" value="localdomain"></avp>
+      <avp name="Host-IP-Address" value="0x00010a03fc5e"></avp>
+      <avp name="Vendor-Id" value="10415"></avp>
+      <avp name="Product-Name" value="SWu-MAR-Client"></avp>
+      <avp name="Origin-State-Id" value="1094807040"></avp>
+      <avp name="Supported-Vendor-Id" value="10415"></avp>
+      <avp name="Auth-Application-Id" value="16777265"></avp>
+      <avp name="Vendor-Specific-Application-Id">
+        <avp name="Vendor-Id" value="10415"></avp>
+        <avp name="Auth-Application-Id" value="16777265"></avp>
+      </avp>
+      <avp name="Firmware-Revision" value="1"></avp>
+    </command>
+  </send>
+
+  <receive channel="channel-1">
+    <command name="CEA"></command>
+  </receive>
+</init>
+
+<traffic loop="true">
+
+  <!-- Send Device-Watchdog Request -->
+	<!-- <send channel="channel-1">
+    <command name="DWR">
+      <avp name="Origin-Host" value="osmo-epdg.local"></avp>
+      <avp name="Origin-Realm" value="localdomain"></avp>
+    </command>
+  </send>
+
+  
+  <receive channel="channel-1" timeout="3000">
+    <command name="DWA"></command>
+  </receive> -->
+
+
+  <!-- Send Multimedia-Auth-Request -->
+  <send channel="channel-1"   delay="2000">
+    <action>
+      <inc-counter name="HbH-counter"></inc-counter>
+      <inc-counter name="EtE-counter"></inc-counter>
+      <inc-counter name="session-counter"></inc-counter>
+      <set-value name="HbH-id" format="$(HbH-counter)"></set-value>
+      <set-value name="EtE-id" format="$(EtE-counter)"></set-value>
+      <set-value name="Session-Id" format="seagull-session-$(session-counter)"></set-value>
+    </action>
+
+    <command name="MAR">
+            <avp name="Session-Id" value="osmo-epdg.local;1;1001"></avp>
+         <avp name="Vendor-Specific-Application-Id">
+                    <avp name="Vendor-Id" value="10415"></avp>
+                    <avp name="Auth-Application-Id" value="16777265"></avp>
+         </avp>
+
+      <avp name="Auth-Session-State" value="1"></avp>
+      <avp name="Origin-Host" value="osmo-epdg.local"></avp>
+      <avp name="Origin-Realm" value="localdomain"></avp>
+        <avp name="Destination-Host" value="idefix.grenoble.hp.com"></avp>
+
+
+		   <avp name="Destination-Realm" value="grenoble.hp.com"></avp>
+      <avp name="User-Name" value="0123456012345678@nai.epc.mnc456.mcc123.3gppnetwork.org"></avp>
+
+      <avp name="SIP-Auth-Data-Item">
+        <avp name="SIP-Authentication-Scheme" value="EAP-AKA"></avp>
+        </avp>
+        <avp name="SIP-Number-Auth-Items" value="1"></avp>
+    </command>
+
+    <action>
+      <start-timer></start-timer>
+    </action>
+  </send>
+
+  <!-- Receive Multimedia-Auth-Answer -->
+  <receive channel="channel-1" timeout="5000">
+    <command name="MAA">
+      <avp name="Result-Code" value="2001"></avp>
+    </command>
+    <action>
+      <stop-timer></stop-timer>
+     </action>
+  </receive>
+
+
+</traffic>
+</scenario>
+
+
